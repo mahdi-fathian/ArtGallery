@@ -1,0 +1,6 @@
+@ArtGalleryApi_HostAddress = http://localhost:5085
+
+GET {{ArtGalleryApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
